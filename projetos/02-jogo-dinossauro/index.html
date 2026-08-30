@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dino Runner Game - Jogo do Dinossauro em JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" charset="UTF-8" defer></script>
+</head>
+<body>
+  <div class="game-wrapper">
+    <div class="header-info">
+      <h1>🦖 Dino Runner Game</h1>
+      <div class="score-container">
+        <span>Pontuação: <strong id="score">0</strong></span>
+        <span>Recorde: <strong id="high-score">0</strong></span>
+      </div>
+    </div>
+
+    <div class="game-container">
+      <div class="background">
+        <div class="dino"></div>
+      </div>
+      <div id="game-over-overlay" class="game-over-overlay hidden">
+        <h2>Fim de Jogo! 💥</h2>
+        <p>Sua pontuação: <span id="final-score">0</span></p>
+        <button id="restart-btn" class="btn-restart">Jogar Novamente 🔄</button>
+      </div>
+    </div>
+
+    <p class="controls-hint">Pressione <strong>Espaço</strong>, <strong>Seta para Cima (⬆️)</strong> ou <strong>Clique na tela</strong> para pular</p>
+  </div>
+</body>
+</html>

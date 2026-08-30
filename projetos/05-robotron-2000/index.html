@@ -1,0 +1,112 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" type="image/jpg" href="img/favicon.ico"/>
+    <title>Robotron 2000</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Teko:wght@300;500&display=swap" rel="stylesheet"> 
+</head>
+<body>
+    <main>
+        <section class="PowerTron">
+            <img class="robo" id="robo" src="img/robotron-azul.png" alt="Robotron 2000">
+            <figcaption class="titulo">Robotron<br>2000</figcaption>
+            <div style="display: flex; gap: 8px; justify-content: center; margin-top: 10px;">
+                <button type="button" class="btn-cor" data-cor="azul" style="background:#00bcd4; width:24px; height:24px; border-radius:50%; border:2px solid #fff; cursor:pointer;" title="Azul"></button>
+                <button type="button" class="btn-cor" data-cor="amarelo" style="background:#fbc02d; width:24px; height:24px; border-radius:50%; border:2px solid #fff; cursor:pointer;" title="Amarelo"></button>
+                <button type="button" class="btn-cor" data-cor="branco" style="background:#eceff1; width:24px; height:24px; border-radius:50%; border:2px solid #333; cursor:pointer;" title="Branco"></button>
+                <button type="button" class="btn-cor" data-cor="preto" style="background:#212121; width:24px; height:24px; border-radius:50%; border:2px solid #fff; cursor:pointer;" title="Preto"></button>
+                <button type="button" class="btn-cor" data-cor="rosa" style="background:#e91e63; width:24px; height:24px; border-radius:50%; border:2px solid #fff; cursor:pointer;" title="Rosa"></button>
+                <button type="button" class="btn-cor" data-cor="vermelho" style="background:#f44336; width:24px; height:24px; border-radius:50%; border:2px solid #fff; cursor:pointer;" title="Vermelho"></button>
+            </div>
+        </section>
+
+        <section class="box estatisticas">
+            <div class="estatistica">
+                <p class="estatistica-titulo">Força</p>
+                <div class="estatistica-valor">
+                    <p class="estatistica-numero" data-estatistica="forca">0</p>
+                </div>
+            </div>
+            <div class="estatistica">
+                <p class="estatistica-titulo">Poder</p>
+                <div class="estatistica-valor">
+                    <p class="estatistica-numero" data-estatistica="poder">0</p>
+                </div>
+            </div>
+            <div class="estatistica">
+                <p class="estatistica-titulo">Energia</p>
+                <div class="estatistica-valor">
+                    <p class="estatistica-numero" data-estatistica="energia">0</p>
+                </div>
+            </div>
+            <div class="estatistica">
+                <p class="estatistica-titulo">Velocidade</p>
+                <div class="estatistica-valor">
+                    <p class="estatistica-numero" data-estatistica="velocidade">0</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="equipamentos">
+            <form class="montador" onsubmit="event.preventDefault(); alert('Configuração do Robotron gravada com sucesso!');">
+                <div class="box montador-conteudo">
+                    <div class="peca">
+                        <label class="peca-titulo">Braços</label>
+                        <div class="controle">
+                            <button type="button" class="controle-ajuste" data-controle="-" data-peca="bracos">-</button>
+                            <input type="text" class="controle-contador" value="00" data-contador readonly>
+                            <button type="button" class="controle-ajuste" data-controle="+" data-peca="bracos">+</button>
+                        </div>
+                    </div>
+                    <hr class="linha">
+                    <div class="peca">
+                        <label class="peca-titulo">Blindagem</label>
+                        <div class="controle">
+                            <button type="button" class="controle-ajuste" data-controle="-" data-peca="blindagem">-</button>
+                            <input type="text" class="controle-contador" value="00" data-contador readonly>
+                            <button type="button" class="controle-ajuste" data-controle="+" data-peca="blindagem">+</button>
+                        </div>
+                    </div>
+                    <hr class="linha">
+                    <div class="peca">
+                        <label class="peca-titulo">Núcleos</label>
+                        <div class="controle">
+                            <button type="button" class="controle-ajuste" data-controle="-" data-peca="nucleos">-</button>
+                            <input type="text" class="controle-contador" value="00" data-contador readonly>
+                            <button type="button" class="controle-ajuste" data-controle="+" data-peca="nucleos">+</button>
+                        </div>
+                    </div>
+                    <hr class="linha">
+                    <div class="peca">
+                        <label class="peca-titulo">Pernas</label>
+                        <div class="controle">
+                            <button type="button" class="controle-ajuste" data-controle="-" data-peca="pernas">-</button>
+                            <input type="text" class="controle-contador" value="00" data-contador readonly>
+                            <button type="button" class="controle-ajuste" data-controle="+" data-peca="pernas">+</button>
+                        </div>
+                    </div>
+                    <hr class="linha">
+                    <div class="peca">
+                        <label class="peca-titulo">Foguetes</label>
+                        <div class="controle">
+                            <button type="button" class="controle-ajuste" data-controle="-" data-peca="foguetes">-</button>
+                            <input type="text" class="controle-contador" value="00" data-contador readonly>
+                            <button type="button" class="controle-ajuste" data-controle="+" data-peca="foguetes">+</button>
+                        </div>
+                    </div>
+                </div>
+                <input type="submit" value="Iniciar produção" class="producao" id="producao">
+            </form>
+        </section>
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

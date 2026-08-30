@@ -1,0 +1,7 @@
+﻿# Sistema / IDEs
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.log
